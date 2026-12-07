@@ -1,6 +1,6 @@
 # AC Graphics Settings
 
-![Last update](https://img.shields.io/badge/Last%20update-2026--12--01-blue.svg)
+![Last update](https://img.shields.io/badge/Last%20update-2026--12--07-blue.svg)
 
 These are config files for AC graphics settings, CSP graphics settings, and Pure settings that I spent a long time tweaking to look good and run well too.
 
@@ -14,7 +14,7 @@ First make sure you have these installed and working already:
 
  - Content Manager
  - Custom Shaders Patch (I tested **0.2.11** and **0.3.1**)
- - Pure LCS (I tested **3.21** and **3.59**)
+ - Pure LCS (I tested **3.21**, **3.59** and **3.63**)
 
 Before continuing it's probably best to back up your existing settings. You can do this in 3 steps:
 
